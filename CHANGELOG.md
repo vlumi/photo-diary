@@ -10,6 +10,7 @@
 - `@fastify/static` 11, which no longer serves dotfiles from the static root (the built app has none).
 - `@inquirer/prompts` 9 under the operator scripts, raising the declared Node floor from 22 to 22.22.2.
 - `chokidar` 6 for the converter's inbox watcher.
+- `jsdom` 31 under the app's tests (dev only).
 
 ## [1.1.5] - 2026-10-29
 
