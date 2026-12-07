@@ -13,6 +13,8 @@ i18n.use(initReactI18next).init({
   resources,
   lng: config.DEFAULT_LANGUAGE,
   fallbackLng: "en",
+  // Some labels are blank on purpose, such as the stats flag column's header.
+  returnEmptyString: true,
 
   keySeparator: false,
 

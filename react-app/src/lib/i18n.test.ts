@@ -4,6 +4,7 @@ import i18next, { type i18n as I18nType } from "i18next";
 import en from "./translations/en.json";
 import fi from "./translations/fi.json";
 import ja from "./translations/ja.json";
+import appI18n from "./i18n";
 
 const locales = { en, fi, ja } as const;
 type LocaleCode = keyof typeof locales;
@@ -76,5 +77,11 @@ describe("plural resolution via i18next", () => {
       keySeparator: false,
     });
     expect(probe.t("greeting")).toBe("hello");
+  });
+});
+
+describe("the app's instance", () => {
+  test("a deliberately blank label stays blank", () => {
+    expect(appI18n.t("stats-col-flag")).toBe("");
   });
 });

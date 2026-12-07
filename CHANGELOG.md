@@ -7,6 +7,13 @@
 - Dropped unused packages from the app: `jose`, `react-is` and `@react-leaflet/core` from its dependencies, and `@tanstack/react-query-devtools` (taking `solid-js` and `seroval` and their security alerts with it), `@testing-library/react`, `@testing-library/jest-dom` and `@testing-library/dom` from its dev tools.
 - Security bump, lockfile only: `cross-spawn` 7.1.2 under the dev tooling, for command injection on Windows.
 - In-range refresh of the server, app, converter and tooling dependencies (lockfile only), taking `glob` 14.0.8 and `minimatch` 11.0.10 past their security alerts everywhere but under `c8`'s `test-exclude` (dev only).
+- `@fastify/static` 11, which no longer serves dotfiles from the static root (the built app has none).
+- `@inquirer/prompts` 9 under the operator scripts, raising the declared Node floor from 22 to 22.22.2.
+- `chokidar` 6 for the converter's inbox watcher.
+- `jsdom` 31 under the app's tests (dev only).
+- `i18next` 27 and `react-i18next` 18, keeping deliberately blank labels blank under the new empty-string default.
+- `framer-motion` 15 for the photo carousel.
+- `react-chartjs-2` 6 for the stats charts, now ESM only.
 
 ## [1.1.5] - 2026-10-29
 
