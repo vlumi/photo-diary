@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.1.6] - 2026-12-07
+
 ### Dependencies
 
 - Dropped unused packages from the app: `jose`, `react-is` and `@react-leaflet/core` from its dependencies, and `@tanstack/react-query-devtools` (taking `solid-js` and `seroval` and their security alerts with it), `@testing-library/react`, `@testing-library/jest-dom` and `@testing-library/dom` from its dev tools.
@@ -944,6 +946,7 @@ Release candidate for 1.0. Cumulative 0.18 → 1.0 changes: end of the JWT-cooki
 
 ## Initial commit - 2020-07-04
 
+[1.1.6]: https://github.com/vlumi/photo-diary/compare/v1.1.5...v1.1.6
 [1.1.5]: https://github.com/vlumi/photo-diary/compare/v1.1.4...v1.1.5
 [1.1.4]: https://github.com/vlumi/photo-diary/compare/v1.1.3...v1.1.4
 [1.1.3]: https://github.com/vlumi/photo-diary/compare/v1.1.2...v1.1.3
