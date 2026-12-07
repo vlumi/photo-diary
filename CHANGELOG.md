@@ -8,6 +8,7 @@
 - Security bump, lockfile only: `cross-spawn` 7.1.2 under the dev tooling, for command injection on Windows.
 - In-range refresh of the server, app, converter and tooling dependencies (lockfile only), taking `glob` 14.0.8 and `minimatch` 11.0.10 past their security alerts everywhere but under `c8`'s `test-exclude` (dev only).
 - `@fastify/static` 11, which no longer serves dotfiles from the static root (the built app has none).
+- `@inquirer/prompts` 9 under the operator scripts, raising the declared Node floor from 22 to 22.22.2.
 
 ## [1.1.5] - 2026-10-29
 

@@ -17,7 +17,7 @@
   "author": "Ville Misaki",
   "license": "MIT",
   "engines": {
-    "node": ">=22"
+    "node": ">=22.22.2"
   },
   "dependencies": {
     "@fastify/compress": "^9.0.0",
@@ -27,7 +27,7 @@
     "@fastify/swagger": "^9.7.0",
     "@fastify/swagger-ui": "^6.0.0",
     "@fastify/type-provider-typebox": "^6.1.0",
-    "@inquirer/prompts": "^8.5.2",
+    "@inquirer/prompts": "^9.0.0",
     "bcrypt": "^6.0.0",
     "better-sqlite3": "^13.0.0",
     "dotenv": "^18.0.7",
