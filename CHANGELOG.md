@@ -12,6 +12,7 @@
 - `chokidar` 6 for the converter's inbox watcher.
 - `jsdom` 31 under the app's tests (dev only).
 - `i18next` 27 and `react-i18next` 18, keeping deliberately blank labels blank under the new empty-string default.
+- `framer-motion` 15 for the photo carousel.
 
 ## [1.1.5] - 2026-10-29
 
