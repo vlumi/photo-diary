@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.1.7] - 2027-01-01
+
 ### Dependencies
 
 - `geo-coord` 1.1, whose parser and conversions no longer pass `NaN` or out-of-range values through, so a photo with malformed GPS EXIF is stored without coordinates instead of with a broken one.
@@ -951,6 +953,7 @@ Release candidate for 1.0. Cumulative 0.18 → 1.0 changes: end of the JWT-cooki
 
 ## Initial commit - 2020-07-04
 
+[1.1.7]: https://github.com/vlumi/photo-diary/compare/v1.1.6...v1.1.7
 [1.1.6]: https://github.com/vlumi/photo-diary/compare/v1.1.5...v1.1.6
 [1.1.5]: https://github.com/vlumi/photo-diary/compare/v1.1.4...v1.1.5
 [1.1.4]: https://github.com/vlumi/photo-diary/compare/v1.1.3...v1.1.4
