@@ -5,6 +5,7 @@
 ### Dependencies
 
 - `geo-coord` 1.1, whose parser and conversions no longer pass `NaN` or out-of-range values through, so a photo with malformed GPS EXIF is stored without coordinates instead of with a broken one.
+- In-range refresh of the server, app, converter and tooling dependencies (lockfile only), taking `minimatch` 11.0.33 and `glob` 14.0.9 past most of their open security alerts.
 
 ## [1.1.6] - 2026-12-07
 
