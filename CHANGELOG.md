@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Dependencies
+
+- `geo-coord` 1.1, whose parser and conversions no longer pass `NaN` or out-of-range values through, so a photo with malformed GPS EXIF is stored without coordinates instead of with a broken one.
+
 ## [1.1.6] - 2026-12-07
 
 ### Dependencies
